@@ -1,0 +1,43 @@
+*{ 
+    box-sizing: border-box;
+    margin: 0px; 
+}
+
+body {
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    background-color: rgb(254, 229, 244);
+    gap: 50px;
+
+}
+
+header{
+    padding-bottom: 30px;
+    display: flex;
+    justify-content: center;
+    min-width: 100dvw;
+    background-color: blueviolet;
+    color: aliceblue;
+    padding: 30px;
+
+}
+
+.cards {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+div{
+    display: flex;
+    background-color: aliceblue;
+    border: 4px dashed rgb(148, 45, 45);
+    border-radius: 10px;
+
+}
+
+.pawn{
+    visibility: hidden;
+}
